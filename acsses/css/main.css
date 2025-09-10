@@ -1,0 +1,25 @@
+.products{
+    position: relative;
+}
+
+.my-modle{
+    width: 500px;
+    height: 450px;
+    background-color: #fff;
+    position: absolute;
+    top: 20%;
+    left: 35%;
+    z-index: 1;
+}
+
+.my-modle img{
+    width: 400px;
+}
+
+.left-btn ,.close-btn ,.right-btn{
+    position: absolute;
+}
+
+.left-btn{
+    background-color: rgb(62, 61, 59);
+}
